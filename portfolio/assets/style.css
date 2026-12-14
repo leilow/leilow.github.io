@@ -1,0 +1,65 @@
+/* Portfolio — matches the naeolokani.com home page */
+:root { --mist: #d6e4f0; --ink: #24323f; --ink-soft: #4a5b6a; --sans: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--mist); color: var(--ink); font-family: "EB Garamond", Georgia, serif; -webkit-font-smoothing: antialiased; }
+main { max-width: 1200px; margin: 0 auto; padding: 24px 24px 80px; }
+a { color: inherit; }
+a:focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; }
+img { display: block; width: 100%; height: auto; }
+
+h1 { font-weight: 400; font-style: italic; font-size: clamp(44px, 8vw, 96px); line-height: 1.05; margin: 10vh 0 0; }
+.lede { font-family: var(--sans); font-size: 13px; letter-spacing: 0.02em; color: var(--ink-soft); margin: 12px 0 0; max-width: 52ch; line-height: 1.5; }
+.home, .back { font-family: var(--sans); font-size: 12px; text-decoration: none; color: var(--ink-soft); }
+.home:hover, .back:hover { color: var(--ink); }
+
+/* Tags and filter pills share the home page's outlined look */
+.tags { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.tag, .filters a, .links a {
+  font-family: var(--sans); font-size: 11px; color: var(--ink); background: none;
+  border: 0.5px solid var(--ink); border-radius: 3px; padding: 3px 7px; text-decoration: none;
+}
+.filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 8vh 0 28px; }
+.filters a { font-size: 12px; }
+.filters a:hover { background: rgba(36,50,63,.08); }
+.filters a[aria-current="page"] { background: var(--ink); color: var(--mist); }
+
+/* Index grid */
+.grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 40px 28px; }
+.card > a { text-decoration: none; display: block; }
+.card img { aspect-ratio: 8 / 5; object-fit: cover; border-radius: 2px; transition: opacity .2s; }
+.card > a:hover img { opacity: .85; }
+.cat { display: block; font-family: var(--sans); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
+.card .cat { margin-top: 14px; }
+.project .cat { margin-top: 14px; text-decoration: none; }
+.project .cat:hover { color: var(--ink); }
+.card h2 { font-weight: 400; font-style: italic; font-size: 28px; line-height: 1.1; margin: 6px 0 0; }
+.card p { font-family: var(--sans); font-size: 13px; line-height: 1.5; color: var(--ink-soft); margin: 6px 0 0; }
+
+/* Project subpages */
+.project { max-width: 820px; }
+.project h1 { margin-top: 8vh; }
+.hero { margin: 36px 0 0; border-radius: 2px; aspect-ratio: 8 / 5; object-fit: cover; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin: 24px 0 0; padding: 16px 0; border-top: 0.5px solid var(--ink); border-bottom: 0.5px solid var(--ink); font-family: var(--sans); font-size: 13px; }
+.facts dt { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
+.facts dd { margin: 4px 0 0; }
+.project section { margin-top: 48px; }
+.project section h2 { font-weight: 400; font-style: italic; font-size: 30px; margin: 0 0 10px; }
+.project section p, .list { font-size: 20px; line-height: 1.5; }
+.list { padding-left: 1.1em; }
+figure { margin: 24px 0 0; }
+figcaption { font-family: var(--sans); font-size: 12px; color: var(--ink-soft); margin-top: 8px; }
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.gallery.cols-3 { grid-template-columns: repeat(3, 1fr); gap: 16px 12px; }
+.gallery figure { margin: 0; }
+.gallery figcaption { font-style: italic; font-family: inherit; font-size: 16px; color: var(--ink); margin-top: 6px; line-height: 1.25; }
+.links { display: flex; gap: 6px; margin-top: 28px; }
+.links a { font-size: 12px; }
+.next { margin-top: 80px; padding-top: 16px; border-top: 0.5px solid var(--ink); display: flex; justify-content: space-between; align-items: baseline; }
+.next span { font-family: var(--sans); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
+.next a { font-style: italic; font-size: 24px; text-decoration: none; }
+
+@media (max-width: 600px) {
+  main { padding: 18px 16px 60px; }
+  .grid { grid-template-columns: 1fr; }
+  .gallery, .gallery.cols-3 { grid-template-columns: 1fr 1fr; }
+}

@@ -1,13 +1,13 @@
-/* Portfolio — matches the naeolokani.com home page */
-:root { --mist: #d6e4f0; --ink: #24323f; --ink-soft: #4a5b6a; --sans: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+/* Portfolio — its own neutral palette, upright headings */
+:root { --mist: #ebebea; --ink: #1d1d1d; --ink-soft: #5d5d5d; --sans: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--mist); color: var(--ink); font-family: "EB Garamond", Georgia, serif; -webkit-font-smoothing: antialiased; }
+html, body { margin: 0; background: var(--mist); color: var(--ink); font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; -webkit-font-smoothing: antialiased; }
 main { max-width: 1200px; margin: 0 auto; padding: 24px 24px 80px; }
 a { color: inherit; }
 a:focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; }
 img { display: block; width: 100%; height: auto; }
 
-h1 { font-weight: 400; font-style: italic; font-size: clamp(44px, 8vw, 96px); line-height: 1.05; margin: 10vh 0 0; }
+h1 { font-weight: 500; font-size: clamp(44px, 8vw, 96px); line-height: 1.05; margin: 10vh 0 0; }
 .lede { font-family: var(--sans); font-size: 13px; letter-spacing: 0.02em; color: var(--ink-soft); margin: 12px 0 0; max-width: 52ch; line-height: 1.5; }
 .home, .back { font-family: var(--sans); font-size: 12px; text-decoration: none; color: var(--ink-soft); }
 .home:hover, .back:hover { color: var(--ink); }
@@ -20,7 +20,7 @@ h1 { font-weight: 400; font-style: italic; font-size: clamp(44px, 8vw, 96px); li
 }
 .filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 8vh 0 28px; }
 .filters a { font-size: 12px; }
-.filters a:hover { background: rgba(36,50,63,.08); }
+.filters a:hover { background: rgba(0,0,0,.07); }
 .filters a[aria-current="page"] { background: var(--ink); color: var(--mist); }
 
 /* Index grid */
@@ -32,7 +32,7 @@ h1 { font-weight: 400; font-style: italic; font-size: clamp(44px, 8vw, 96px); li
 .card .cat { margin-top: 14px; }
 .project .cat { margin-top: 14px; text-decoration: none; }
 .project .cat:hover { color: var(--ink); }
-.card h2 { font-weight: 400; font-style: italic; font-size: 28px; line-height: 1.1; margin: 6px 0 0; }
+.card h2 { font-weight: 500; font-size: 28px; line-height: 1.1; margin: 6px 0 0; }
 .card p { font-family: var(--sans); font-size: 13px; line-height: 1.5; color: var(--ink-soft); margin: 6px 0 0; }
 
 /* Project subpages */
@@ -43,20 +43,22 @@ h1 { font-weight: 400; font-style: italic; font-size: clamp(44px, 8vw, 96px); li
 .facts dt { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
 .facts dd { margin: 4px 0 0; }
 .project section { margin-top: 48px; }
-.project section h2 { font-weight: 400; font-style: italic; font-size: 30px; margin: 0 0 10px; }
-.project section p, .list { font-size: 20px; line-height: 1.5; }
+.project section h2 { font-weight: 500; font-size: 30px; margin: 0 0 10px; }
+.project section p, .list { font-size: 22px; line-height: 1.5; }
+.project section p { margin: 0 0 0.75em; }
+.project section p:last-child { margin-bottom: 0; }
 .list { padding-left: 1.1em; }
 figure { margin: 24px 0 0; }
 figcaption { font-family: var(--sans); font-size: 12px; color: var(--ink-soft); margin-top: 8px; }
 .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .gallery.cols-3 { grid-template-columns: repeat(3, 1fr); gap: 16px 12px; }
 .gallery figure { margin: 0; }
-.gallery figcaption { font-style: italic; font-family: inherit; font-size: 16px; color: var(--ink); margin-top: 6px; line-height: 1.25; }
+.gallery figcaption { font-family: inherit; font-size: 16px; color: var(--ink); margin-top: 6px; line-height: 1.25; }
 .links { display: flex; gap: 6px; margin-top: 28px; }
 .links a { font-size: 12px; }
 .next { margin-top: 80px; padding-top: 16px; border-top: 0.5px solid var(--ink); display: flex; justify-content: space-between; align-items: baseline; }
 .next span { font-family: var(--sans); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
-.next a { font-style: italic; font-size: 24px; text-decoration: none; }
+.next a { font-size: 24px; text-decoration: none; }
 
 @media (max-width: 600px) {
   main { padding: 18px 16px 60px; }
@@ -80,11 +82,27 @@ figcaption { font-family: var(--sans); font-size: 12px; color: var(--ink-soft); 
 @media (max-width: 520px) { .project .matrix-hint { display: block; } }
 .matrix figcaption { margin-top: 10px; }
 
-.project .matrix-lede { font-size: 20px; line-height: 1.5; margin: 0 0 22px; color: var(--ink); }
+.project .matrix-lede { font-size: 22px; line-height: 1.5; margin: 0 0 22px; color: var(--ink); }
 
 .matrix-outcomes { margin: 22px 0 0; padding: 16px 0 0; border-top: 0.5px solid var(--ink); }
-.project .matrix-outcomes h3 { font-weight: 400; font-style: italic; font-size: 22px; margin: 0 0 10px; }
+.project .matrix-outcomes h3 { font-weight: 500; font-size: 22px; margin: 0 0 10px; }
 .matrix-outcomes ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; font-family: var(--sans); font-size: 14px; line-height: 1.45; }
 .matrix-outcomes li::before { content: "↗"; margin-right: 8px; color: var(--ink-soft); }
 @media (max-width: 600px) { .matrix-outcomes ul { grid-template-columns: 1fr; } }
 .project .matrix-start { font-family: var(--sans); font-size: 13px; color: var(--ink-soft); margin: 0 0 10px; }
+
+/* Glossary of Hawaiian terms */
+.glossary { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px 28px; }
+.glossary dt { font-size: 20px; font-weight: 600; }
+.glossary dd { margin: 2px 0 0; font-family: var(--sans); font-size: 13px; line-height: 1.45; color: var(--ink-soft); }
+
+/* Mixed-shape galleries keep each image whole */
+.gallery.masonry { display: block; columns: 3; column-gap: 12px; }
+.gallery.masonry > * { break-inside: avoid; margin: 0 0 12px; }
+@media (max-width: 600px) { .gallery.masonry { columns: 2; } }
+
+/* Justified gallery: every row shares one height, nothing cropped */
+.gallery.justified { display: flex; flex-wrap: wrap; gap: 12px; }
+.gallery.justified .j { flex: var(--ar) 1 calc(var(--ar) * 160px); }
+.gallery.justified .j img { width: 100%; height: auto; }
+@media (max-width: 600px) { .gallery.justified .j { flex-basis: calc(var(--ar) * 110px); } }

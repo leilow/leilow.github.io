@@ -110,3 +110,7 @@ figcaption { font-family: var(--sans); font-size: 12px; color: var(--ink-soft); 
 /* A project can sit in more than one category */
 .project .cats { display: block; margin-top: 14px; font-family: var(--sans); font-size: 11px; color: var(--ink-soft); }
 .project .cats .cat { display: inline; margin-top: 0; }
+
+.logo { display: inline-block; border: 0; padding: 0; line-height: 0; }
+.logo img { width: 40px; height: 40px; mix-blend-mode: multiply; transition: opacity .2s; }
+.logo:hover img { opacity: .7; }

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leimomi Bong</title>
 <meta name="description" content="Leimomi Bong — host of The Catalyst on Bytemarks Café, Hawaiʻi Public Radio.">
-<meta name="theme-color" content="#d6e4f0">
+<meta name="theme-color" content="#e9e4ec">
 <link rel="canonical" href="https://naeolokani.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://naeolokani.com/">
@@ -20,26 +20,36 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
 <style>
-  :root { --mist: #d6e4f0; --ink: #24323f; --ink-soft: #4a5b6a; }
+  :root { --ink: #1f2a35; --ink-soft: #3c4a57; }
   * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--mist); color: var(--ink); font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; -webkit-font-smoothing: antialiased; }
-  main { min-height: 100vh; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; }
+  html, body { margin: 0; background: #e9e4ec; color: var(--ink); font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; -webkit-font-smoothing: antialiased; }
+  .wash { position: fixed; inset: -40px; z-index: 0; }
+  .wash img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(18px) saturate(1.05); opacity: 0; animation: wash 27s ease-in-out infinite; }
+  .wash img:nth-child(1) { animation-delay: 0s; }
+  .wash img:nth-child(2) { animation-delay: 9s; }
+  .wash img:nth-child(3) { animation-delay: 18s; }
+  @keyframes wash { 0%, 100% { opacity: 0; } 8%, 33% { opacity: 1; } 41% { opacity: 0; } }
+  .wash::after { content: ""; position: absolute; inset: 0; background: rgba(255, 255, 255, .28); }
+  main { position: relative; z-index: 1; min-height: 100vh; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; }
+  .mark { width: 72px; height: 72px; padding: 10px; background: rgba(255, 255, 255, .88); border-radius: 4px; box-shadow: 0 1px 12px rgba(31, 42, 53, .08); }
+  .mark img { width: 100%; height: 100%; display: block; mix-blend-mode: multiply; }
   h1 { font-weight: 500; font-style: italic; font-size: clamp(44px, 8vw, 96px); line-height: 1.05; margin: 14vh 0 0; }
-  p { font-family: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 12px; letter-spacing: 0.02em; color: var(--ink-soft); margin: 10px 0 0; }
   nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10vh; }
-  a { font-family: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 12px; color: var(--ink); text-decoration: none; border: 0.5px solid var(--ink); border-radius: 3px; padding: 3px 7px; }
+  a { font-family: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 12px; color: var(--ink); text-decoration: none; background: rgba(255, 255, 255, .7); border: 0.5px solid rgba(31, 42, 53, .5); border-radius: 999px; padding: 5px 11px; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); transition: background .2s; }
+  a:hover { background: rgba(255, 255, 255, .95); }
   a:focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; }
-  @media (max-width: 600px) { main { padding: 18px 16px; } }
   .glow { animation: glow 5s ease-in-out 1s 6; }
-  @keyframes glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(36, 50, 63, 0); } 50% { box-shadow: 0 0 10px 2px rgba(36, 50, 63, .22); } }
-  @media (prefers-reduced-motion: reduce) { .glow { animation: none; } }
+  @keyframes glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); } 50% { box-shadow: 0 0 14px 4px rgba(255, 255, 255, .9); } }
+  @media (prefers-reduced-motion: reduce) { .glow { animation: none; } .wash img { animation: none; } .wash img:nth-child(2) { opacity: 1; } }
+  @media (max-width: 600px) { main { padding: 18px 16px; } }
 </style>
 </head>
 <body>
+<div class="wash" aria-hidden="true"><img src="/assets/home/wash-1.jpg" alt=""><img src="/assets/home/wash-2.jpg" alt=""><img src="/assets/home/wash-3.jpg" alt=""></div>
 <main>
   <div>
+    <div class="mark"><img src="/portfolio/assets/img/logo.png" alt="Naeolokani"></div>
     <h1>Leimomi Bong</h1>
-    <p>Host of The Catalyst on Bytemarks Café, Hawaiʻi Public Radio.</p>
   </div>
   <nav>
     <a href="/catalyst/">The Catalyst</a>

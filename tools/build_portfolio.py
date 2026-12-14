@@ -36,7 +36,7 @@ OLELO_IMG = "https://substackcdn.com/image/fetch/$s_!YpxD!,f_auto,q_auto:good,fl
 
 # Each section is (heading, text) or (heading, html, True) when it contains links.
 PROJECTS = [
-    dict(slug="the-catalyst", title="The Catalyst", cat="Media",
+    dict(slug="the-catalyst", title="The Catalyst", cat=["Media", "Technical Work"],
          img="the-catalyst.jpg", img_alt="The Catalyst title card", pos="left center",
          short="A twice-monthly tech segment on Bytemarks Café, Hawaiʻi Public Radio. Each episode spotlights a company, project, or research shaping technology in Hawaiʻi and the Pacific, from drones mapping a heiau on Kauaʻi to ahupuaʻa thinking on Mars.",
          facts=[("Airs", "Twice a month on HPR-1"), ("Since", "May 2026"), ("Episodes", f"12/{catalyst_slots()}", "episode-count")],
@@ -164,7 +164,7 @@ def card(p, up=""):
     return f"""    <li class="card">
       <a href="{up}{p['slug']}/">
         <img src="{img_src(p['img'], up)}" alt="{e(p['img_alt'])}"{pos_style(p)} loading="lazy">
-        <span class="cat">{e(p['cat'])}</span>
+        <span class="cat">{e(' · '.join(cats(p)))}</span>
         <h2>{e(p['title'])}</h2>
         <p>{e(p['short'])}</p>
       </a>
@@ -180,7 +180,7 @@ def cat_nav(current, up):
 def listing(title, lede, current, projects, up):
     cards = "\n".join(card(p, up) for p in projects)
     back = '<a class="home" href="/">Leimomi Bong</a>' if current is None else '<a class="home" href="../">← Portfolio</a>'
-    return HEAD.format(title=f"{title} — Leimomi Bong", desc=lede, css=f"{up}assets/style.css?v=9") + f"""<main>
+    return HEAD.format(title=f"{title} — Leimomi Bong", desc=lede, css=f"{up}assets/style.css?v=10") + f"""<main>
   <header class="site">
     {back}
     <h1>{e(title)}</h1>
@@ -201,12 +201,15 @@ def index():
     return listing("Portfolio", "Selected work in radio, web, community, and photography.", None, PROJECTS, "")
 
 def category(c):
-    return listing(c, CAT_INTRO[c], c, [p for p in PROJECTS if p["cat"] == c], "../")
+    return listing(c, CAT_INTRO[c], c, [p for p in PROJECTS if c in cats(p)], "../")
 
 def facts(p):
     return "".join(f"<div><dt>{e(f[0])}</dt><dd" + (f' id="{f[2]}"' if len(f) > 2 else "") + f">{e(f[1])}</dd></div>" for f in p["facts"])
 
 ROOT_IMG = pathlib.Path(__file__).resolve().parent.parent / "portfolio" / "assets" / "img"
+
+def cats(p):
+    return p["cat"] if isinstance(p["cat"], list) else [p["cat"]]
 
 def body(p):
     # An unheaded section continues the one before it, so its paragraphs sit together.
@@ -248,12 +251,12 @@ def body(p):
 def page(i, p):
     nxt = PROJECTS[(i + 1) % len(PROJECTS)]
     return HEAD.format(title=f"{p['title']} — Leimomi Bong", desc=p["short"],
-                       css="../assets/style.css?v=9") + f"""<main class="project">
+                       css="../assets/style.css?v=10") + f"""<main class="project">
   <a class="back" href="../">← Portfolio</a>
   <header>
     <h1>{e(p['title'])}</h1>
     <p class="lede">{e(p['short'])}</p>
-    <a class="cat" href="../{cslug(p['cat'])}/">{e(p['cat'])}</a>
+    <span class="cats">{' · '.join(f'<a class="cat" href="../{cslug(c)}/">{e(c)}</a>' for c in cats(p))}</span>
   </header>
   <img class="hero" src="{img_src(p['img'], '../')}" alt="{e(p['img_alt'])}"{pos_style(p)}>
   <dl class="facts">{facts(p)}</dl>

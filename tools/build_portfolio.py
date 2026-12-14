@@ -55,7 +55,7 @@ PROJECTS = [
 
     dict(slug="olelo-noeau-search", title="ʻŌlelo Noʻeau Search", cat="Technical Work",
          img=OLELO_IMG, img_alt="Screenshot of the ʻŌlelo Noʻeau Search tool",
-         short="A free, mobile-friendly search tool for Mary Kawena Pukui’s ʻŌlelo Noʻeau, the landmark collection of Hawaiian proverbs and poetical sayings. Launched as a hoʻokupu for Mahina ʻŌlelo Hawaiʻi 2026, with keyword highlighting, index tags, source links, and a daily proverb.",
+         short="A free, mobile-friendly search tool for Mary Kawena Pukui’s ʻŌlelo Noʻeau, the landmark collection of Hawaiian proverbs and poetical sayings. Launched as a gift for Mahina ʻŌlelo Hawaiʻi 2026, with keyword highlighting, index tags, source links, and a daily proverb.",
          facts=[("Launched", "February 2026"), ("Visitors", "2,985 in six months"), ("Page views", "5,561 in six months")],
          sections=[
             ('Overview', 'Tūtū Pukui’s proverbs, searchable from any phone or desktop. Built for Hawaiian-language learners, kumu hula, scholars, and the simply curious, the site went live during Mahina ʻŌlelo Hawaiʻi.'),

@@ -31,15 +31,14 @@
   @keyframes wash { 0%, 100% { opacity: 0; } 8%, 33% { opacity: 1; } 41% { opacity: 0; } }
   .wash::after { content: ""; position: absolute; inset: 0; background: rgba(255, 255, 255, .28); }
   main { position: relative; z-index: 1; min-height: 100vh; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; }
-  .mark { width: 72px; height: 72px; padding: 10px; background: rgba(255, 255, 255, .88); border-radius: 4px; box-shadow: 0 1px 12px rgba(31, 42, 53, .08); }
+  .mark { width: 40px; height: 40px; }
   .mark img { width: 100%; height: 100%; display: block; mix-blend-mode: multiply; }
-  h1 { font-weight: 500; font-style: italic; font-size: clamp(44px, 8vw, 96px); line-height: 1.05; margin: 14vh 0 0; }
-  nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10vh; }
-  a { font-family: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 12px; color: var(--ink); text-decoration: none; background: rgba(255, 255, 255, .7); border: 0.5px solid rgba(31, 42, 53, .5); border-radius: 999px; padding: 5px 11px; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); transition: background .2s; }
-  a:hover { background: rgba(255, 255, 255, .95); }
+  h1 { font-weight: 500; font-style: italic; font-size: clamp(44px, 8vw, 96px); line-height: 1.05; margin: 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 20px; }
+  a { font-family: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 12px; color: var(--ink); text-decoration: none; border: 0.5px solid var(--ink); border-radius: 3px; padding: 3px 7px; }
   a:focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; }
   .glow { animation: glow 5s ease-in-out 1s 6; }
-  @keyframes glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); } 50% { box-shadow: 0 0 14px 4px rgba(255, 255, 255, .9); } }
+  @keyframes glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(36, 50, 63, 0); } 50% { box-shadow: 0 0 10px 2px rgba(36, 50, 63, .22); } }
   @media (prefers-reduced-motion: reduce) { .glow { animation: none; } .wash img { animation: none; } .wash img:nth-child(2) { opacity: 1; } }
   @media (max-width: 600px) { main { padding: 18px 16px; } }
 </style>
@@ -47,16 +46,16 @@
 <body>
 <div class="wash" aria-hidden="true"><img src="/assets/home/wash-1.jpg" alt=""><img src="/assets/home/wash-2.jpg" alt=""><img src="/assets/home/wash-3.jpg" alt=""></div>
 <main>
+  <div class="mark"><img src="/portfolio/assets/img/logo.png" alt="Naeolokani"></div>
   <div>
-    <div class="mark"><img src="/portfolio/assets/img/logo.png" alt="Naeolokani"></div>
     <h1>Leimomi Bong</h1>
-  </div>
   <nav>
     <a href="/catalyst/">The Catalyst</a>
     <a class="glow" href="/portfolio/">Portfolio</a>
     <a href="https://www.linkedin.com/in/leimomibong/">LinkedIn ↗</a>
     <a href="https://www.hawaiipublicradio.org/people/leimomi">Leimomi on HPR ↗</a>
   </nav>
+  </div>
 </main>
 </body>
 </html>

@@ -7,7 +7,7 @@ a { color: inherit; }
 a:focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; }
 img { display: block; width: 100%; height: auto; }
 
-h1 { font-weight: 500; font-size: clamp(44px, 8vw, 96px); line-height: 1.05; margin: 10vh 0 0; }
+h1 { font-weight: 500; font-size: clamp(44px, 8vw, 96px); line-height: 1.05; margin: 32px 0 0; }
 .lede { font-family: var(--sans); font-size: 13px; letter-spacing: 0.02em; color: var(--ink-soft); margin: 12px 0 0; max-width: 52ch; line-height: 1.5; }
 .home, .back { font-family: var(--sans); font-size: 12px; text-decoration: none; color: var(--ink-soft); }
 .home:hover, .back:hover { color: var(--ink); }

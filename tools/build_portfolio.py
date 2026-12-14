@@ -60,6 +60,7 @@ PROJECTS = [
             ("", "Check out the full <a href=\"https://freight.cargo.site/m/H2090723999181359857000853638920/FireShot-Capture-006---Purple-Maia-Foundation-Mail----Eahou-Fest-Wrap-Up---Staff-Shout-Out_---mail.google.com.png\">email recap</a>.", True),
             ("Team Players", '<div class="team"><div><h3>Planning</h3><ul><li>Ashlynn Miyashiro</li><li>Hālau ʻŌhia</li><li>Keoni DeFranco</li><li>Leimomi Bong</li><li>Makana Waikiki</li><li>Tiare Ribeaux</li></ul></div><div><h3>Support</h3><ul><li>Ikaika Bishop - Awa Workshop</li><li>Kaikaina &amp; Waiw.ai Studio - ‘Ōpio Engagement</li><li>Mālama Team - Panels and Workshops</li><li>Nicole Brodie - Admin</li><li>Victor Lee - Food and Beverage</li></ul></div><div><h3>Funders</h3><ul><li>Donavan Kealoha and Kelsey Amos 🙏🏽</li></ul></div><div><h3>Volunteers</h3><ul><li>Purple Maiʻa ʻŌhana - Magic and Encouragement!</li></ul></div><div><h3>Community</h3><ul><li>Ashley Luka - Illustrator</li><li>Emma Koa - Designer</li><li>Liliʻuokalani Trust</li><li>Mana Maoli</li></ul></div></div>', True),
          ],
+         gallery_ratio="4 / 5",
          gallery_cols=3,
          gallery=[("eahou/01.jpg", 'Eahou Fest 2024 poster, September 12 to 14'), ("eahou/02.jpg", 'Two organizers at the Eahou Fest merch table with shirts and hats'), ("eahou/03.jpg", 'Poster for the $18.93 three-day pass'), ("eahou/04.jpg", 'Map of the Nite Mākeke layout on Beretania Street'), ("eahou/05.jpg", 'Eahou Fest tote bag'), ("eahou/06.jpg", 'Kekuhi spotlight poster for the keynote'), ("eahou/07.jpg", 'Poster for Hālau ʻŌhia workshops at Eahou Fest'), ("eahou/08.jpg", 'Two attendees with Eahou Fest lanyards'), ("eahou/09.jpg", 'Poster on the meaning of Kamōʻiliʻili, with a historic map'), ("eahou/10.jpg", 'Group photo of attendees under the festival tent'), ("eahou/11.jpg", 'Illustrated portrait in a yellow Eahou Fest shirt'), ("eahou/12.jpg", 'Eahou Fest t-shirt design'), ("eahou/13.jpg", 'Poster for the Pasifika film showcase'), ("eahou/14.jpg", 'Poster for Hoʻi Hou Nā Wai on Friday, September 13'), ("eahou/15.jpg", 'Poster for the Nite Mākeke at the Japanese Cultural Center'), ("eahou/16.jpg", 'Schedule for moʻolelo, kaʻao, and design thinking'), ("eahou/17.jpg", 'Schedule for education, wellness, and food sovereignty'), ("eahou/18.jpg", 'Schedule for housing solutions and the circular economy')],
          links=[("Eahou Fest ↗", "https://purplemaia.org/eahoufest/")]),
@@ -79,11 +80,14 @@ PROJECTS = [
 
     dict(slug="photos", title="Photography", cat="Photography",
          img="photography/12-faces.jpg", img_alt="A couple wearing lei, smiling together under a wooden pavilion",
-         short="Photography has become an unexpected asset in my work. These images from 2024 have found their way into our website, projects, and various organizational materials.",
+         short="Portraits of community members, made in the field with Purple Maiʻa for projects and organizational materials. Shot in natural light on a Fujifilm X-Pro2, the series documents the people behind the work, not just the places and projects.",
          facts=[("Year", "2024"), ("Camera", "Fujifilm X-Pro2")],
          sections=[
-            ("", "While not officially part of my role, compelling photos can reinforce the stories we are sharing with community. Below are some of my favorite captures with a focus on portraits. Next year, I want to get into medium format shooting, and learning more about studio lighting."),
+            ("Overview", "Photography was never officially part of my job. It became a way to record who we worked alongside, not only where we went or what we built. Images from 2024 have since found their way into websites and print pieces for several different organizations."),
+            ("Approach", "Some frames are portraiture; others are detail shots, like hands sorting seed jars at a workbench, lei taking shape over a table of blossoms, or a lion dance costume up close. Subjects stand in their own element: among breadfruit and kalo, beside drying beds, under hala."),
+            ("Up next", "Medium format, and learning to light a studio."),
          ],
+         gallery_ratio="2 / 3",
          gallery_cols=3,
          gallery=[("photography/01.jpg", 'Red lion dance costume up close'), ("photography/03.jpg", 'Farmer in a Makaʻu Farmers shirt and cap among breadfruit leaves'), ("photography/04.jpg", 'Smiling farmer in a Makaʻu Farmers shirt and cap among breadfruit leaves'), ("photography/05.jpg", 'Man in a red shirt standing in a forest'), ("photography/06.jpg", 'Man standing on a log beside a kalo patch'), ("photography/07.jpg", 'Man in a cap and white t-shirt beneath hala trees'), ("photography/08.jpg", 'Man throwing a shaka beside drying beds at a farm'), ("photography/09.jpg", 'Man in a maroon shirt seated on a garden bench'), ("photography/10.jpg", 'Man in a camouflage jacket in a forest clearing'), ("photography/11.jpg", 'Two farmers among banana and kalo plants'), ("photography/12.jpg", 'Couple smiling together under a wooden pavilion'), ("photography/13.jpg", 'Two people at work in a small roastery kitchen'), ("photography/14.jpg", 'Man in a red Lahaina shirt at an outdoor event'), ("photography/15.jpg", 'Hula dancers in yellow performing under a tent'), ("photography/16.jpg", 'Woman wearing a lei, making lei at a table of flowers'), ("photography/17.jpg", 'Hands sorting plant materials and jars at a workbench')],
          links=[]),
@@ -179,7 +183,7 @@ def body(p):
         cls = "gallery cols-3" if p.get("gallery_cols") == 3 else "gallery"
         out += f"""  <section>
     <h2>{e(p.get("gallery_title", "Photos"))}</h2>
-    <div class="{cls}"{' id="episode-art"' if p.get("live_episodes") else ""}>
+    <div class="{cls}"{' id="episode-art"' if p.get("live_episodes") else ""}{f' style="--tile: {p["gallery_ratio"]}"' if p.get("gallery_ratio") else ""}>
 {imgs}
     </div>
   </section>

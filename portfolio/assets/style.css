@@ -68,3 +68,6 @@ figcaption { font-family: var(--sans); font-size: 12px; color: var(--ink-soft); 
 .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px 24px; font-family: var(--sans); font-size: 13px; line-height: 1.5; }
 .team h3 { font-size: 11px; font-weight: 400; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); margin: 0 0 6px; }
 .team ul { list-style: none; padding: 0; margin: 0; }
+
+/* Same-size gallery tiles when a page sets --tile */
+.gallery[style*="--tile"] img { aspect-ratio: var(--tile); object-fit: cover; }

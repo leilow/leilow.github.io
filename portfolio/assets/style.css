@@ -71,3 +71,19 @@ figcaption { font-family: var(--sans); font-size: 12px; color: var(--ink-soft); 
 
 /* Same-size gallery tiles when a page sets --tile */
 .gallery[style*="--tile"] img { aspect-ratio: var(--tile); object-fit: cover; }
+
+/* Window of discourse matrix (The Catalyst) */
+.matrix { margin: 8px 0 0; }
+.matrix-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.matrix-svg { display: block; width: 100%; min-width: 470px; height: auto; }
+.project .matrix-hint { display: none; line-height: 1.4; font-family: var(--sans); font-size: 11px; color: var(--ink-soft); margin: 0 0 6px; }
+@media (max-width: 520px) { .project .matrix-hint { display: block; } }
+.matrix figcaption { margin-top: 10px; }
+
+.project .matrix-lede { font-style: italic; font-size: 22px; line-height: 1.35; margin: 0 0 18px; color: var(--ink); }
+
+.matrix-outcomes { margin: 22px 0 0; padding: 16px 0 0; border-top: 0.5px solid var(--ink); }
+.project .matrix-outcomes h3 { font-weight: 400; font-style: italic; font-size: 22px; margin: 0 0 10px; }
+.matrix-outcomes ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; font-family: var(--sans); font-size: 14px; line-height: 1.45; }
+.matrix-outcomes li::before { content: "↗"; margin-right: 8px; color: var(--ink-soft); }
+@media (max-width: 600px) { .matrix-outcomes ul { grid-template-columns: 1fr; } }

@@ -53,7 +53,7 @@ PROJECTS = [
     dict(slug="eahou-fest", title="Eahou Fest", cat="Community",
          img="eahou/01.jpg", img_alt="Eahou Fest 2024 poster, September 12 to 14", pos="center 30%",
          short="Eahou Fest is a three-day festival celebrating moʻolelo and ea through technology, culture, education, and interactive media. It brings our community together to collaborate, learn, and create lasting change.",
-         facts=[("Dates", "September 12–14, 2024"), ("Role", "Co-lead Organizer")],
+         facts=[("Dates", "September 12–14, 2024"), ("Role", "Co-lead Organizer"), ("Also", "Graphic design, website, newsletter")],
          sections=[
             ("", "The journey from concept to execution was wildly dynamic. Our vision evolved from a park festival to a one-day conference, before finally taking shape as a three-day event. Thanks to our talented and agile team, the final production came together swiftly. Once we established our branding (funny story, ask Ashlynn, or any of our designers about the this!) we built momentum around the \"Eahou Fest\" identity and created the engaging content showcased below."),
             ("", "For me, the most inspiring aspect was connecting with the diverse artists, individuals, and organizations eager to participate—a testament to Purple Maiʻa's respected position in our community. There's growing enthusiasm about making Eahou Fest an annual gathering to explore ea and advance the philosophical principles outlined in our manifesto. As someone passionate about process and systems, I see potential for developing this into a framework for organizing circular conferences that truly serve a community."),

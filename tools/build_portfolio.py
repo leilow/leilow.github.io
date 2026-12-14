@@ -51,17 +51,18 @@ PROJECTS = [
          links=[("Try ʻŌlelo Noʻeau Search ↗", "https://www.olelonoeau.com"), ("Read the essay on Substack ↗", "https://leiimomii.substack.com/p/hauoli-mahina-olelo-hawaii")]),
 
     dict(slug="eahou-fest", title="Eahou Fest", cat="Community",
-         img="eahou-fest.jpg", img_alt="Eahou Fest 2024 poster, September 12 to 14", pos="center 30%",
-         short="A three-day festival in Honolulu, September 12–14, 2024, celebrating moʻolelo and ea through technology, culture, education, and interactive media. Organized by Purple Maiʻa with Hālau ʻŌhia, with workshops, panels, a Pasifika film showcase, and a night mākeke.",
-         facts=[("Dates", "September 12–14, 2024"), ("Organizers", "Purple Maiʻa with Hālau ʻŌhia"), ("Role", "Planning team")],
+         img="eahou/01.jpg", img_alt="Eahou Fest 2024 poster, September 12 to 14", pos="center 30%",
+         short="Eahou Fest is a three-day festival celebrating moʻolelo and ea through technology, culture, education, and interactive media. It brings our community together to collaborate, learn, and create lasting change.",
+         facts=[("Dates", "September 12–14, 2024"), ("Role", "Co-lead Organizer")],
          sections=[
-            ('Overview', 'The festival gathered people to collaborate, learn, and build lasting change. Thursday centered moʻolelo, kaʻao, and design thinking; Friday turned to education, wellness, and food sovereignty; Saturday closed on housing solutions and the circular economy.'),
-            ('Program', 'Kekuhi gave the keynote, and the hālau ran a weekend of workshops. Friday evening, Hoʻi Hou Nā Wai and the Nite Mākeke filled the Japanese Cultural Center in Mōʻiliʻili, and a Pasifika film showcase screened during the run. Passes cost $18.93, a nod to 1893.'),
-            ('From idea to festival', 'The concept shifted more than once, from a park festival to a one-day conference before settling into its final form. I sat on the planning committee with Ashlynn Miyashiro, Keoni DeFranco, Makana Waikiki, Tiare Ribeaux, and Hālau ʻŌhia; once the brand and story locked in, momentum followed.'),
-            ('Looking ahead', 'The most rewarding part was meeting the artists, practitioners, and organizations eager to take part. The model could grow into a framework for circular conferences that truly serve their host communities.'),
+            ("", "The journey from concept to execution was wildly dynamic. Our vision evolved from a park festival to a one-day conference, before finally taking shape as a three-day event. Thanks to our talented and agile team, the final production came together swiftly. Once we established our branding (funny story, ask Ashlynn, or any of our designers about the this!) we built momentum around the \"Eahou Fest\" identity and created the engaging content showcased below."),
+            ("", "For me, the most inspiring aspect was connecting with the diverse artists, individuals, and organizations eager to participate—a testament to Purple Maiʻa's respected position in our community. There's growing enthusiasm about making Eahou Fest an annual gathering to explore ea and advance the philosophical principles outlined in our manifesto. As someone passionate about process and systems, I see potential for developing this into a framework for organizing circular conferences that truly serve a community."),
+            ("", "Check out the full <a href=\"https://freight.cargo.site/m/H2090723999181359857000853638920/FireShot-Capture-006---Purple-Maia-Foundation-Mail----Eahou-Fest-Wrap-Up---Staff-Shout-Out_---mail.google.com.png\">email recap</a>.", True),
+            ("Team Players", '<div class="team"><div><h3>Planning</h3><ul><li>Ashlynn Miyashiro</li><li>Hālau ʻŌhia</li><li>Keoni DeFranco</li><li>Leimomi Bong</li><li>Makana Waikiki</li><li>Tiare Ribeaux</li></ul></div><div><h3>Support</h3><ul><li>Ikaika Bishop - Awa Workshop</li><li>Kaikaina &amp; Waiw.ai Studio - ‘Ōpio Engagement</li><li>Mālama Team - Panels and Workshops</li><li>Nicole Brodie - Admin</li><li>Victor Lee - Food and Beverage</li></ul></div><div><h3>Funders</h3><ul><li>Donavan Kealoha and Kelsey Amos 🙏🏽</li></ul></div><div><h3>Volunteers</h3><ul><li>Purple Maiʻa ʻŌhana - Magic and Encouragement!</li></ul></div><div><h3>Community</h3><ul><li>Ashley Luka - Illustrator</li><li>Emma Koa - Designer</li><li>Liliʻuokalani Trust</li><li>Mana Maoli</li></ul></div></div>', True),
          ],
-         gallery=[("eahou-fest-2.jpg", "Kekuhi spotlight poster for the Eahou Fest keynote"), ("eahou-fest-3.jpg", "Eahou Fest tote bag")],
-         links=[("eahoufest.com ↗", "https://eahoufest.com")]),
+         gallery_cols=3,
+         gallery=[("eahou/01.jpg", 'Eahou Fest 2024 poster, September 12 to 14'), ("eahou/02.jpg", 'Two organizers at the Eahou Fest merch table with shirts and hats'), ("eahou/03.jpg", 'Poster for the $18.93 three-day pass'), ("eahou/04.jpg", 'Map of the Nite Mākeke layout on Beretania Street'), ("eahou/05.jpg", 'Eahou Fest tote bag'), ("eahou/06.jpg", 'Kekuhi spotlight poster for the keynote'), ("eahou/07.jpg", 'Poster for Hālau ʻŌhia workshops at Eahou Fest'), ("eahou/08.jpg", 'Two attendees with Eahou Fest lanyards'), ("eahou/09.jpg", 'Poster on the meaning of Kamōʻiliʻili, with a historic map'), ("eahou/10.jpg", 'Group photo of attendees under the festival tent'), ("eahou/11.jpg", 'Illustrated portrait in a yellow Eahou Fest shirt'), ("eahou/12.jpg", 'Eahou Fest t-shirt design'), ("eahou/13.jpg", 'Poster for the Pasifika film showcase'), ("eahou/14.jpg", 'Poster for Hoʻi Hou Nā Wai on Friday, September 13'), ("eahou/15.jpg", 'Poster for the Nite Mākeke at the Japanese Cultural Center'), ("eahou/16.jpg", 'Schedule for moʻolelo, kaʻao, and design thinking'), ("eahou/17.jpg", 'Schedule for education, wellness, and food sovereignty'), ("eahou/18.jpg", 'Schedule for housing solutions and the circular economy')],
+         links=[("Eahou Fest ↗", "https://purplemaia.org/eahoufest/")]),
 
     dict(slug="website-mea", title="Website Mea", cat="Technical Work", hidden=True,  # hidden until Leimomi updates it
          img="website-mea.jpg", img_alt="The Lahaina Community Land Trust team at the Hoʻomau Maui Festival", pos="center 30%",
@@ -165,11 +166,12 @@ def facts(p):
     return "".join(f"<div><dt>{e(f[0])}</dt><dd" + (f' id="{f[2]}"' if len(f) > 2 else "") + f">{e(f[1])}</dd></div>" for f in p["facts"])
 
 def body(p):
-    out = "".join(f"""  <section>
-    <h2>{e(s[0])}</h2>
-    <p>{s[1] if len(s) > 2 else e(s[1])}</p>
-  </section>
-""" for s in p["sections"])
+    def sec(s):
+        h = f"    <h2>{e(s[0])}</h2>\n" if s[0] else ""
+        t = s[1] if len(s) > 2 else e(s[1])
+        t = t if t.startswith("<div") else f"<p>{t}</p>"
+        return f"  <section>\n{h}    {t}\n  </section>\n"
+    out = "".join(sec(s) for s in p["sections"])
     if p.get("gallery"):
         def item(g):
             img = f'<img src="../assets/img/{g[0]}" alt="{e(g[1])}" loading="lazy">'

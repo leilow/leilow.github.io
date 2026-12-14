@@ -79,12 +79,10 @@ PROJECTS = [
 
     dict(slug="photos", title="Photography", cat="Photography",
          img="photography/12-faces.jpg", img_alt="A couple wearing lei, smiling together under a wooden pavilion",
-         short="Portraits of community members, made in the field with Purple Maiʻa for projects and organizational materials. Shot in natural light on a Fujifilm X-Pro2, the series documents the people behind the work, not just the places and projects.",
+         short="Photography has become an unexpected asset in my work. These images from 2024 have found their way into our website, projects, and various organizational materials.",
          facts=[("Year", "2024"), ("Camera", "Fujifilm X-Pro2")],
          sections=[
-            ("Overview", "Photography was never officially part of my job. It became a way to record who we worked alongside, not only where we went or what we built. Images from 2024 have since found their way into websites and print pieces for several different organizations."),
-            ("Approach", "Some frames are portraiture; others are detail shots, like hands sorting seed jars at a workbench, lei taking shape over a table of blossoms, or a lion dance costume up close. Subjects stand in their own element: among breadfruit and kalo, beside drying beds, under hala."),
-            ("Up next", "Medium format, and learning to light a studio."),
+            ("", "While not officially part of my role, compelling photos can reinforce the stories we are sharing with community. Below are some of my favorite captures with a focus on portraits. Next year, I want to get into medium format shooting, and learning more about studio lighting."),
          ],
          gallery_cols=3,
          gallery=[("photography/01.jpg", 'Red lion dance costume up close'), ("photography/03.jpg", 'Farmer in a Makaʻu Farmers shirt and cap among breadfruit leaves'), ("photography/04.jpg", 'Smiling farmer in a Makaʻu Farmers shirt and cap among breadfruit leaves'), ("photography/05.jpg", 'Man in a red shirt standing in a forest'), ("photography/06.jpg", 'Man standing on a log beside a kalo patch'), ("photography/07.jpg", 'Man in a cap and white t-shirt beneath hala trees'), ("photography/08.jpg", 'Man throwing a shaka beside drying beds at a farm'), ("photography/09.jpg", 'Man in a maroon shirt seated on a garden bench'), ("photography/10.jpg", 'Man in a camouflage jacket in a forest clearing'), ("photography/11.jpg", 'Two farmers among banana and kalo plants'), ("photography/12.jpg", 'Couple smiling together under a wooden pavilion'), ("photography/13.jpg", 'Two people at work in a small roastery kitchen'), ("photography/14.jpg", 'Man in a red Lahaina shirt at an outdoor event'), ("photography/15.jpg", 'Hula dancers in yellow performing under a tent'), ("photography/16.jpg", 'Woman wearing a lei, making lei at a table of flowers'), ("photography/17.jpg", 'Hands sorting plant materials and jars at a workbench')],
